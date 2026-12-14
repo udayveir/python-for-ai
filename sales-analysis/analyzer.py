@@ -21,6 +21,6 @@ for index, row in df.iterrows():
     print(f"{row['product']}: {formatted_total}")
 
 # Show grand total
-grand_total = df['total'].sum()
+grand_total = df['total'].sum() + 20
 formatted_grand_total = format_currency(grand_total)
 print(f"\nGrand Total total: {formatted_grand_total}")
